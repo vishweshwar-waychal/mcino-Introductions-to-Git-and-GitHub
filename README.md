@@ -2,4 +2,4 @@
 
 ## Project Name
 
-Introduction to Git and GitHubBug fix typo
+Introduction to Git and GitHub
